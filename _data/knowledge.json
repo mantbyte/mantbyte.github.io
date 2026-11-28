@@ -7556,7 +7556,23 @@
         "Serverless"
       ],
       "url": "/tech/2026/11/28/unkernel-linux-kernel-webassembly.html"
+    },
+    {
+      "title": "Scaling to 14 Million Tokens: How Google\u2019s MaxText and JAX are Revolutionizing Long-Context LLM Training",
+      "slug": "scaling-14-million-tokens-maxtext-jax",
+      "date": "2026-11-29",
+      "category": "Tech",
+      "key_topics": [
+        "MaxText",
+        "JAX",
+        "LLM",
+        "Cloud TPU",
+        "Context Parallelism",
+        "Machine Learning",
+        "AI Infrastructure"
+      ],
+      "url": "/tech/2026/11/29/scaling-14-million-tokens-maxtext-jax.html"
     }
   ],
-  "last_updated": "2026-11-28T15:18:03.195411+00:00"
+  "last_updated": "2026-11-28T23:29:58.160089+00:00"
 }
