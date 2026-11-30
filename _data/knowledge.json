@@ -7604,7 +7604,23 @@
         "AI Safety"
       ],
       "url": "/tech/2026/11/29/architectural-dangers-monolithic-google-account-bans.html"
+    },
+    {
+      "title": "Anatomy of CVE-2026-124286: The Critical Erlang/OTP TLS Handshake Vulnerability",
+      "slug": "cve-2026-124286-erlang-otp-tls-vulnerability",
+      "date": "2026-11-30",
+      "category": "Tech",
+      "key_topics": [
+        "Erlang",
+        "OTP",
+        "Cybersecurity",
+        "CVE-2026-124286",
+        "TLS",
+        "Vulnerability",
+        "Backend"
+      ],
+      "url": "/tech/2026/11/30/cve-2026-124286-erlang-otp-tls-vulnerability.html"
     }
   ],
-  "last_updated": "2026-11-29T17:31:53.004573+00:00"
+  "last_updated": "2026-11-30T07:17:50.814596+00:00"
 }
