@@ -7620,7 +7620,23 @@
         "Backend"
       ],
       "url": "/tech/2026/11/30/cve-2026-124286-erlang-otp-tls-vulnerability.html"
+    },
+    {
+      "title": "Unwinding the Iron Link: China's Export Controls and the US Robotics Supply Chain Vulnerability",
+      "slug": "china-export-controls-us-robotics",
+      "date": "2026-12-01",
+      "category": "Geopolitics",
+      "key_topics": [
+        "Robotics",
+        "Supply Chain",
+        "China",
+        "Export Controls",
+        "Hardware",
+        "Automation",
+        "Geopolitics"
+      ],
+      "url": "/geopolitics/2026/12/01/china-export-controls-us-robotics.html"
     }
   ],
-  "last_updated": "2026-11-30T07:17:50.814596+00:00"
+  "last_updated": "2026-11-30T22:12:29.943884+00:00"
 }
