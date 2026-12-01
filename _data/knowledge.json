@@ -7636,7 +7636,23 @@
         "Geopolitics"
       ],
       "url": "/geopolitics/2026/12/01/china-export-controls-us-robotics.html"
+    },
+    {
+      "title": "Architecting Agentic Inference: Pairing NVIDIA GB300 Racks with Cerebras CS-3 Wafer Systems",
+      "slug": "architecting-agentic-inference-gb300-cs3",
+      "date": "2026-12-01",
+      "category": "Tech",
+      "key_topics": [
+        "NVIDIA",
+        "Cerebras",
+        "Agentic AI",
+        "Inference",
+        "Hardware",
+        "GPU",
+        "AI Architecture"
+      ],
+      "url": "/tech/2026/12/01/architecting-agentic-inference-gb300-cs3.html"
     }
   ],
-  "last_updated": "2026-11-30T22:12:29.943884+00:00"
+  "last_updated": "2026-12-01T15:13:24.112338+00:00"
 }
