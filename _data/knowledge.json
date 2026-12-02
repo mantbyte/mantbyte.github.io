@@ -7652,7 +7652,23 @@
         "AI Architecture"
       ],
       "url": "/tech/2026/12/01/architecting-agentic-inference-gb300-cs3.html"
+    },
+    {
+      "title": "Bringing Claude On-Premises: AWS, Amazon Bedrock, and Enterprise AI Factories",
+      "slug": "bringing-claude-on-premises-aws-bedrock",
+      "date": "2026-12-02",
+      "category": "Tech",
+      "key_topics": [
+        "AWS",
+        "Amazon Bedrock",
+        "Claude",
+        "Artificial Intelligence",
+        "Cloud Computing",
+        "Data Privacy",
+        "Enterprise AI"
+      ],
+      "url": "/tech/2026/12/02/bringing-claude-on-premises-aws-bedrock.html"
     }
   ],
-  "last_updated": "2026-12-01T15:13:24.112338+00:00"
+  "last_updated": "2026-12-02T14:59:35.720450+00:00"
 }
