@@ -7700,7 +7700,23 @@
         "Silicon Sovereignty"
       ],
       "url": "/geopolitics/2026/12/04/jensen-huang-senate-testimony-semiconductor-crackdown.html"
+    },
+    {
+      "title": "Securing the Container Ecosystem: Docker's Transition to Post-Quantum Cryptography",
+      "slug": "docker-post-quantum-cryptography",
+      "date": "2026-12-05",
+      "category": "Tech",
+      "key_topics": [
+        "Docker",
+        "Post-Quantum Cryptography",
+        "Container Security",
+        "DevOps",
+        "Cybersecurity",
+        "TLS",
+        "Encryption"
+      ],
+      "url": "/tech/2026/12/05/docker-post-quantum-cryptography.html"
     }
   ],
-  "last_updated": "2026-12-04T09:35:29.647898+00:00"
+  "last_updated": "2026-12-04T20:33:10.241461+00:00"
 }
