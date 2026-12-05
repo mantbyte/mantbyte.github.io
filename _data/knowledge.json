@@ -7747,7 +7747,22 @@
         "Consensus"
       ],
       "url": "/tech/2026/12/05/cloudflare-quepaxa-redefines-global-consensus.html"
+    },
+    {
+      "title": "When AI Meets Cryptography: Dissecting the Anthropic and OpenAI Post-Quantum Warning",
+      "slug": "ai-cryptography-post-quantum-warning",
+      "date": "2026-12-06",
+      "category": "Tech",
+      "key_topics": [
+        "Artificial Intelligence",
+        "Cryptography",
+        "Cybersecurity",
+        "Post-Quantum",
+        "OpenAI",
+        "Anthropic"
+      ],
+      "url": "/tech/2026/12/06/ai-cryptography-post-quantum-warning.html"
     }
   ],
-  "last_updated": "2026-12-05T11:40:42.056291+00:00"
+  "last_updated": "2026-12-05T20:08:15.638532+00:00"
 }
