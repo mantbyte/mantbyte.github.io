@@ -7731,7 +7731,23 @@
         "Software Engineering"
       ],
       "url": "/news/2026/12/05/california-ab-1609-human-customer-service-act.html"
+    },
+    {
+      "title": "Beyond Raft and Paxos: How Cloudflare's Adoption of QuePaxa Redefines Global Consensus",
+      "slug": "cloudflare-quepaxa-redefines-global-consensus",
+      "date": "2026-12-05",
+      "category": "Tech",
+      "key_topics": [
+        "QuePaxa",
+        "Cloudflare",
+        "Distributed Systems",
+        "Raft",
+        "Paxos",
+        "Edge Computing",
+        "Consensus"
+      ],
+      "url": "/tech/2026/12/05/cloudflare-quepaxa-redefines-global-consensus.html"
     }
   ],
-  "last_updated": "2026-12-05T02:51:27.628159+00:00"
+  "last_updated": "2026-12-05T11:40:42.056291+00:00"
 }
