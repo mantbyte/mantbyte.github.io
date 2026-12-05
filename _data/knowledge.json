@@ -7716,7 +7716,22 @@
         "Encryption"
       ],
       "url": "/tech/2026/12/05/docker-post-quantum-cryptography.html"
+    },
+    {
+      "title": "Architecting for California's Right to Human Customer Service Act (AB 1609): A Technical Compliance Guide",
+      "slug": "california-ab-1609-human-customer-service-act",
+      "date": "2026-12-05",
+      "category": "News",
+      "key_topics": [
+        "AB 1609",
+        "Customer Service",
+        "Enterprise Architecture",
+        "AI Regulation",
+        "Compliance",
+        "Software Engineering"
+      ],
+      "url": "/news/2026/12/05/california-ab-1609-human-customer-service-act.html"
     }
   ],
-  "last_updated": "2026-12-04T20:33:10.241461+00:00"
+  "last_updated": "2026-12-05T02:51:27.628159+00:00"
 }
