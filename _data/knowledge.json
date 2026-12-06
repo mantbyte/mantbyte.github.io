@@ -7762,7 +7762,23 @@
         "Anthropic"
       ],
       "url": "/tech/2026/12/06/ai-cryptography-post-quantum-warning.html"
+    },
+    {
+      "title": "When AI Cracks the Code: OpenAI and Anthropic Reveal Internet Cryptography Weaknesses",
+      "slug": "ai-cracks-internet-cryptography-weaknesses",
+      "date": "2026-12-06",
+      "category": "Tech",
+      "key_topics": [
+        "Artificial Intelligence",
+        "Cybersecurity",
+        "Cryptography",
+        "OpenAI",
+        "Anthropic",
+        "Zero-Day",
+        "Machine Learning"
+      ],
+      "url": "/tech/2026/12/06/ai-cracks-internet-cryptography-weaknesses.html"
     }
   ],
-  "last_updated": "2026-12-05T20:08:15.638532+00:00"
+  "last_updated": "2026-12-06T11:36:45.586123+00:00"
 }
