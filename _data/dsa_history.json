@@ -96,5 +96,6 @@
   "String - Greedy - Lexicographical Optimization with Bounded Operations",
   "Sliding Window - Deque & Hash Map - Constrained Frequency Maximum",
   "Array - Number Theory & Binary Search - Greatest Common Divisor",
-  "Array - Number Theory & Sieve - Prime Factorization and Frequency Counting"
+  "Array - Number Theory & Sieve - Prime Factorization and Frequency Counting",
+  "String - Greedy - Lexicographical Optimization"
 ]
