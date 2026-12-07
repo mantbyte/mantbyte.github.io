@@ -7794,7 +7794,22 @@
         "Enterprise Security"
       ],
       "url": "/tech/2026/12/07/ai-agent-privilege-escalation-mcp-vulnerabilities.html"
+    },
+    {
+      "title": "The New Crypto Wars: NSA Weighs Restrictions on AI-Powered Cryptography",
+      "slug": "nsa-restrictions-ai-cryptography",
+      "date": "2026-12-07",
+      "category": "Geopolitics",
+      "key_topics": [
+        "Cryptography",
+        "NSA",
+        "Artificial Intelligence",
+        "Cybersecurity",
+        "Machine Learning",
+        "Geopolitics"
+      ],
+      "url": "/geopolitics/2026/12/07/nsa-restrictions-ai-cryptography.html"
     }
   ],
-  "last_updated": "2026-12-06T20:08:20.838181+00:00"
+  "last_updated": "2026-12-07T02:22:06.393123+00:00"
 }
