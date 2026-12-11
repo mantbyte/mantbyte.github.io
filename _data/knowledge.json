@@ -7904,7 +7904,23 @@
         "Hardware Security"
       ],
       "url": "/tech/2026/12/11/breaking-hdcp-ai-firmware-extraction.html"
+    },
+    {
+      "title": "Beyond Electron: Deconstructing Discord's Rust and GPUI Migration (Project Phoenix)",
+      "slug": "beyond-electron-discord-rust-gpui-migration",
+      "date": "2026-12-12",
+      "category": "Tech",
+      "key_topics": [
+        "Rust",
+        "GPUI",
+        "Discord",
+        "Electron",
+        "Performance",
+        "Desktop Apps",
+        "Project Phoenix"
+      ],
+      "url": "/tech/2026/12/12/beyond-electron-discord-rust-gpui-migration.html"
     }
   ],
-  "last_updated": "2026-12-11T05:36:05.568298+00:00"
+  "last_updated": "2026-12-11T23:05:15.992877+00:00"
 }
