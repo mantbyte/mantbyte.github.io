@@ -7888,7 +7888,23 @@
         "AI Compliance"
       ],
       "url": "/geopolitics/2026/12/10/navigating-safe-ai-act-federal-oversight.html"
+    },
+    {
+      "title": "Breaking HDCP 2.x: AI-Powered Firmware Extraction and HDMI Video Decryption",
+      "slug": "breaking-hdcp-ai-firmware-extraction",
+      "date": "2026-12-11",
+      "category": "Tech",
+      "key_topics": [
+        "HDCP 2.x",
+        "AI Security",
+        "Firmware Extraction",
+        "HDMI Encryption",
+        "Reverse Engineering",
+        "DRM",
+        "Hardware Security"
+      ],
+      "url": "/tech/2026/12/11/breaking-hdcp-ai-firmware-extraction.html"
     }
   ],
-  "last_updated": "2026-12-10T09:17:07.072122+00:00"
+  "last_updated": "2026-12-11T05:36:05.568298+00:00"
 }
