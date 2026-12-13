@@ -7952,7 +7952,22 @@
         "Vulnerabilities"
       ],
       "url": "/tech/2026/12/13/mediatek-mt-wifi-vulnerabilities-wpa2-wpa3.html"
+    },
+    {
+      "title": "Anatomy of AI Hulud: How Malicious Campaigns are Targeting Autonomous AI Agents",
+      "slug": "anatomy-ai-hulud-targeting-agents",
+      "date": "2026-12-14",
+      "category": "Tech",
+      "key_topics": [
+        "AI Security",
+        "Autonomous Agents",
+        "Supply Chain Security",
+        "Malware Analysis",
+        "Developer Tooling",
+        "Cybersecurity"
+      ],
+      "url": "/tech/2026/12/14/anatomy-ai-hulud-targeting-agents.html"
     }
   ],
-  "last_updated": "2026-12-13T05:53:59.758960+00:00"
+  "last_updated": "2026-12-13T21:08:44.915721+00:00"
 }
