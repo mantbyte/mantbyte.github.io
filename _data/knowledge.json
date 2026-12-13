@@ -7936,7 +7936,23 @@
         "intelligence-as-a-service"
       ],
       "url": "/geopolitics/2026/12/12/commercial-space-infrastructure-geopolitics.html"
+    },
+    {
+      "title": "Unpacking MediaTek mt_wifi Vulnerabilities: WPA2/WPA3 Auth Bypasses and SAE Key Recovery",
+      "slug": "mediatek-mt-wifi-vulnerabilities-wpa2-wpa3",
+      "date": "2026-12-13",
+      "category": "Tech",
+      "key_topics": [
+        "MediaTek",
+        "mt_wifi",
+        "Cybersecurity",
+        "WPA3",
+        "WPA2",
+        "Linux Kernel",
+        "Vulnerabilities"
+      ],
+      "url": "/tech/2026/12/13/mediatek-mt-wifi-vulnerabilities-wpa2-wpa3.html"
     }
   ],
-  "last_updated": "2026-12-12T14:15:31.032748+00:00"
+  "last_updated": "2026-12-13T05:53:59.758960+00:00"
 }
