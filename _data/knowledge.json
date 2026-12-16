@@ -8028,7 +8028,23 @@
         "IDE"
       ],
       "url": "/tech/2026/12/16/github-agent-host-protocol-ahp.html"
+    },
+    {
+      "title": "Unpacking 'Dirty Wrap' (CVE-2026-145930): The Linux Kernel kTLS Vulnerability",
+      "slug": "dirty-wrap-cve-2026-145930-linux-ktls",
+      "date": "2026-12-17",
+      "category": "Tech",
+      "key_topics": [
+        "Linux Kernel",
+        "CVE-2026-145930",
+        "Dirty Wrap",
+        "kTLS",
+        "Privilege Escalation",
+        "Cybersecurity",
+        "Container Escape"
+      ],
+      "url": "/tech/2026/12/17/dirty-wrap-cve-2026-145930-linux-ktls.html"
     }
   ],
-  "last_updated": "2026-12-16T16:57:46.813094+00:00"
+  "last_updated": "2026-12-16T23:53:41.778274+00:00"
 }
