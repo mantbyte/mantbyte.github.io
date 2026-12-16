@@ -104,5 +104,6 @@
   "Array - Number Theory & Hash Table - Greatest Common Divisor Frequency Optimization",
   "String - Greedy & Backtracking - Lexicographical Optimization",
   "Dynamic Programming - 2D Grid - State Machine and Prefix Optimization",
-  "String - Greedy & String Manipulation - Lexicographical Optimization"
+  "String - Greedy & String Manipulation - Lexicographical Optimization",
+  "Dynamic Programming - Divide and Conquer Optimization - Range Cost Minimization"
 ]
