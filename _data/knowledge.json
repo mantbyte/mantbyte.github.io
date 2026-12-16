@@ -7998,7 +7998,22 @@
         "Banking Architecture"
       ],
       "url": "/tech/2026/12/15/nubank-model-context-protocol-mcp-ai-agents.html"
+    },
+    {
+      "title": "Poisoning the Well: How AI-Hulud and Config Injection Target Autonomous Coding Agents",
+      "slug": "ai-hulud-config-injection-coding-agents",
+      "date": "2026-12-16",
+      "category": "Tech",
+      "key_topics": [
+        "AI Security",
+        "Autonomous Agents",
+        "Supply Chain",
+        "DevSecOps",
+        "Malware",
+        "Cybersecurity"
+      ],
+      "url": "/tech/2026/12/16/ai-hulud-config-injection-coding-agents.html"
     }
   ],
-  "last_updated": "2026-12-15T11:54:48.257942+00:00"
+  "last_updated": "2026-12-16T05:46:42.535360+00:00"
 }
