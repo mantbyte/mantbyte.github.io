@@ -8013,7 +8013,22 @@
         "Cybersecurity"
       ],
       "url": "/tech/2026/12/16/ai-hulud-config-injection-coding-agents.html"
+    },
+    {
+      "title": "Inside GitHub's Agent Host Protocol (AHP): Decoupling AI Agents for Seamless Multi-Surface Workflows",
+      "slug": "github-agent-host-protocol-ahp",
+      "date": "2026-12-16",
+      "category": "Tech",
+      "key_topics": [
+        "GitHub",
+        "AHP",
+        "AI Agents",
+        "Software Architecture",
+        "Developer Tools",
+        "IDE"
+      ],
+      "url": "/tech/2026/12/16/github-agent-host-protocol-ahp.html"
     }
   ],
-  "last_updated": "2026-12-16T05:46:42.535360+00:00"
+  "last_updated": "2026-12-16T16:57:46.813094+00:00"
 }
