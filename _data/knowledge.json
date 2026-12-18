@@ -8091,7 +8091,23 @@
         "Data Breach"
       ],
       "url": "/tech/2026/12/18/contabo-security-breach-budget-cloud-risks.html"
+    },
+    {
+      "title": "Anatomy of a Public Sector Breach: Unpatched Oracle WebLogic Vulnerabilities and the HMRC Legacy Crisis",
+      "slug": "hmrc-oracle-weblogic-breach-legacy-risks",
+      "date": "2026-12-19",
+      "category": "News",
+      "key_topics": [
+        "Oracle WebLogic",
+        "Cybersecurity",
+        "Legacy Systems",
+        "Data Breach",
+        "Public Sector",
+        "DevOps",
+        "Vulnerability Management"
+      ],
+      "url": "/news/2026/12/19/hmrc-oracle-weblogic-breach-legacy-risks.html"
     }
   ],
-  "last_updated": "2026-12-18T17:34:03.671391+00:00"
+  "last_updated": "2026-12-18T21:44:54.089397+00:00"
 }
