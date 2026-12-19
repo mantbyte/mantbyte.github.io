@@ -8138,7 +8138,23 @@
         "Ethics"
       ],
       "url": "/geopolitics/2026/12/19/ai-labs-threaten-scientific-freedom.html"
+    },
+    {
+      "title": "Anatomy of a Breach: Why 1Password Is Retiring Linux from Its Corporate Fleet",
+      "slug": "1password-retiring-linux-corporate-fleet",
+      "date": "2026-12-20",
+      "category": "Tech",
+      "key_topics": [
+        "1Password",
+        "Cybersecurity",
+        "Linux",
+        "Endpoint Security",
+        "Data Breach",
+        "Social Engineering",
+        "EDR"
+      ],
+      "url": "/tech/2026/12/20/1password-retiring-linux-corporate-fleet.html"
     }
   ],
-  "last_updated": "2026-12-19T16:47:39.565113+00:00"
+  "last_updated": "2026-12-19T21:01:51.956299+00:00"
 }
