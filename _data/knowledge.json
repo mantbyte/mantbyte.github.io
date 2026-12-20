@@ -8154,7 +8154,22 @@
         "EDR"
       ],
       "url": "/tech/2026/12/20/1password-retiring-linux-corporate-fleet.html"
+    },
+    {
+      "title": "Anatomy of a Breach: Why 1Password Is Retiring Linux from Its Corporate Fleet",
+      "slug": "1password-retires-linux-fleet",
+      "date": "2026-12-20",
+      "category": "Tech",
+      "key_topics": [
+        "1Password",
+        "Linux",
+        "Cybersecurity",
+        "Endpoint Security",
+        "Social Engineering",
+        "Developer Workflows"
+      ],
+      "url": "/tech/2026/12/20/1password-retires-linux-fleet.html"
     }
   ],
-  "last_updated": "2026-12-19T21:01:51.956299+00:00"
+  "last_updated": "2026-12-20T04:22:58.631412+00:00"
 }
