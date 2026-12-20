@@ -8184,7 +8184,23 @@
         "DevSecOps"
       ],
       "url": "/tech/2026/12/20/1password-linux-fleet-breach-fake-interview.html"
+    },
+    {
+      "title": "Closing the Open Web: How Developers Are Using 'Robotic' and nftables to Block Anthropic Scrapers",
+      "slug": "blocking-ai-scrapers-robotic-nftables",
+      "date": "2026-12-20",
+      "category": "Tech",
+      "key_topics": [
+        "AI Scrapers",
+        "nftables",
+        "Robotic",
+        "Cybersecurity",
+        "Web Development",
+        "Anthropic",
+        "Infrastructure"
+      ],
+      "url": "/tech/2026/12/20/blocking-ai-scrapers-robotic-nftables.html"
     }
   ],
-  "last_updated": "2026-12-20T11:51:37.845689+00:00"
+  "last_updated": "2026-12-20T17:03:48.107703+00:00"
 }
