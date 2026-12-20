@@ -8169,7 +8169,22 @@
         "Developer Workflows"
       ],
       "url": "/tech/2026/12/20/1password-retires-linux-fleet.html"
+    },
+    {
+      "title": "Anatomy of a Supply Chain Heist: Why 1Password Retired Its Linux Fleet After a Fake Job Interview Breach",
+      "slug": "1password-linux-fleet-breach-fake-interview",
+      "date": "2026-12-20",
+      "category": "Tech",
+      "key_topics": [
+        "Cybersecurity",
+        "1Password",
+        "Supply Chain Security",
+        "Linux",
+        "Social Engineering",
+        "DevSecOps"
+      ],
+      "url": "/tech/2026/12/20/1password-linux-fleet-breach-fake-interview.html"
     }
   ],
-  "last_updated": "2026-12-20T04:22:58.631412+00:00"
+  "last_updated": "2026-12-20T11:51:37.845689+00:00"
 }
