@@ -8292,7 +8292,22 @@
         "LLM Training"
       ],
       "url": "/news/2026/12/23/cloudflare-ai-privacy-deletion-enterprise-risk.html"
+    },
+    {
+      "title": "Unraveling the DNSSEC Validation Flaw: How Aggressive Synthesis Broke Major Resolvers",
+      "slug": "dnssec-validation-flaw-aggressive-synthesis",
+      "date": "2026-12-23",
+      "category": "Tech",
+      "key_topics": [
+        "DNSSEC",
+        "Cybersecurity",
+        "DNS",
+        "Networking",
+        "Vulnerability",
+        "Protocols"
+      ],
+      "url": "/tech/2026/12/23/dnssec-validation-flaw-aggressive-synthesis.html"
     }
   ],
-  "last_updated": "2026-12-23T05:29:12.755519+00:00"
+  "last_updated": "2026-12-23T13:26:18.699201+00:00"
 }
