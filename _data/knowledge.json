@@ -8277,7 +8277,22 @@
         "GPU Architecture"
       ],
       "url": "/tech/2026/12/23/carbon-footprint-climate-impact-ai.html"
+    },
+    {
+      "title": "The Fine Print Trap: What Cloudflare's Quiet AI Privacy Deletion Means for Enterprise Engineering",
+      "slug": "cloudflare-ai-privacy-deletion-enterprise-risk",
+      "date": "2026-12-23",
+      "category": "News",
+      "key_topics": [
+        "Cloudflare",
+        "AI Privacy",
+        "Enterprise Security",
+        "Edge Infrastructure",
+        "Telemetry",
+        "LLM Training"
+      ],
+      "url": "/news/2026/12/23/cloudflare-ai-privacy-deletion-enterprise-risk.html"
     }
   ],
-  "last_updated": "2026-12-22T22:52:50.414086+00:00"
+  "last_updated": "2026-12-23T05:29:12.755519+00:00"
 }
