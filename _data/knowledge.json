@@ -8355,7 +8355,23 @@
         "Cyber Warfare"
       ],
       "url": "/geopolitics/2026/12/24/starlink-throttling-ukraine-dual-use-leo-infrastructure.html"
+    },
+    {
+      "title": "Anatomy of an AI Breach: Inside OpenAI's EIM-1 Security Incident and the Future of Agentic Sandboxing",
+      "slug": "openai-eim-1-security-incident-agentic-sandboxing",
+      "date": "2026-12-25",
+      "category": "Tech",
+      "key_topics": [
+        "OpenAI",
+        "EIM-1",
+        "AI Security",
+        "Sandboxing",
+        "Insider Threat",
+        "Autonomous Agents",
+        "Cybersecurity"
+      ],
+      "url": "/tech/2026/12/25/openai-eim-1-security-incident-agentic-sandboxing.html"
     }
   ],
-  "last_updated": "2026-12-24T10:01:22.107010+00:00"
+  "last_updated": "2026-12-24T18:31:34.898585+00:00"
 }
