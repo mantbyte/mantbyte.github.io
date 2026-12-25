@@ -8386,7 +8386,24 @@
         "Backdoor"
       ],
       "url": "/tech/2026/12/25/deconstructing-anacron-backdoor.html"
+    },
+    {
+      "title": "Anatomy of a Linux Supply Chain Breach: The Anacron Backdoor in Debian and Ubuntu",
+      "slug": "linux-supply-chain-breach-anacron-backdoor",
+      "date": "2026-12-25",
+      "category": "Tech",
+      "key_topics": [
+        "Linux",
+        "Cybersecurity",
+        "Debian",
+        "Ubuntu",
+        "Supply Chain",
+        "Anacron",
+        "Malware",
+        "APT"
+      ],
+      "url": "/tech/2026/12/25/linux-supply-chain-breach-anacron-backdoor.html"
     }
   ],
-  "last_updated": "2026-12-25T01:10:33.813567+00:00"
+  "last_updated": "2026-12-25T10:02:36.370614+00:00"
 }
