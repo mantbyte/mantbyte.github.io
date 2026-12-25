@@ -8371,7 +8371,22 @@
         "Cybersecurity"
       ],
       "url": "/tech/2026/12/25/openai-eim-1-security-incident-agentic-sandboxing.html"
+    },
+    {
+      "title": "The Ghost in the Daemon: Deconstructing the Upstate Anacron Backdoor",
+      "slug": "deconstructing-anacron-backdoor",
+      "date": "2026-12-25",
+      "category": "Tech",
+      "key_topics": [
+        "Cybersecurity",
+        "Linux",
+        "Anacron",
+        "Supply Chain Security",
+        "DevOps",
+        "Backdoor"
+      ],
+      "url": "/tech/2026/12/25/deconstructing-anacron-backdoor.html"
     }
   ],
-  "last_updated": "2026-12-24T18:31:34.898585+00:00"
+  "last_updated": "2026-12-25T01:10:33.813567+00:00"
 }
