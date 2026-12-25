@@ -8403,7 +8403,23 @@
         "APT"
       ],
       "url": "/tech/2026/12/25/linux-supply-chain-breach-anacron-backdoor.html"
+    },
+    {
+      "title": "Anatomy of a Fintech Heist: The Coinbase Deposit Processing Bug Exploit",
+      "slug": "coinbase-deposit-bug-fintech-heist",
+      "date": "2026-12-26",
+      "category": "Tech",
+      "key_topics": [
+        "Cybersecurity",
+        "Fintech",
+        "Coinbase",
+        "Smart Contracts",
+        "Business Logic",
+        "Blockchain",
+        "Exploit"
+      ],
+      "url": "/tech/2026/12/26/coinbase-deposit-bug-fintech-heist.html"
     }
   ],
-  "last_updated": "2026-12-25T10:02:36.370614+00:00"
+  "last_updated": "2026-12-25T18:32:19.629620+00:00"
 }
