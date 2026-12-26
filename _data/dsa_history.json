@@ -113,5 +113,6 @@
   "Array - Greedy & Prefix Sums - Optimal Cost Transformation",
   "Sliding Window - Monotonic Deque - Range Maximum Queries",
   "Bit Manipulation & Greedy - Array Equalization via Bitwise Operations",
-  "Array - Greedy & Fenwick Tree - Inversion Count and Swaps Optimization"
+  "Array - Greedy & Fenwick Tree - Inversion Count and Swaps Optimization",
+  "Tree - Binary Lifting & Segment Tree - GCD Path Queries"
 ]
