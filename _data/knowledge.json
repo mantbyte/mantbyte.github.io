@@ -8435,7 +8435,22 @@
         "Data Centers"
       ],
       "url": "/tech/2026/12/26/architecting-google-data-center-supply-chain-ai-platform.html"
+    },
+    {
+      "title": "Architecting Google's Data Center Supply Chain AI Platform with ADK and MCP",
+      "slug": "google-data-center-supply-chain-ai-platform",
+      "date": "2026-12-26",
+      "category": "Tech",
+      "key_topics": [
+        "Google ADK",
+        "Model Context Protocol",
+        "Data Center AI",
+        "Supply Chain Architecture",
+        "Cloud Infrastructure",
+        "Enterprise AI"
+      ],
+      "url": "/tech/2026/12/26/google-data-center-supply-chain-ai-platform.html"
     }
   ],
-  "last_updated": "2026-12-26T01:00:15.698031+00:00"
+  "last_updated": "2026-12-26T09:38:21.761324+00:00"
 }
