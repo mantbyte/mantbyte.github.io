@@ -8419,7 +8419,23 @@
         "Exploit"
       ],
       "url": "/tech/2026/12/26/coinbase-deposit-bug-fintech-heist.html"
+    },
+    {
+      "title": "Architecting Google's Data Center Supply Chain AI Platform: ADK, MCP, and Spanner in Action",
+      "slug": "architecting-google-data-center-supply-chain-ai-platform",
+      "date": "2026-12-26",
+      "category": "Tech",
+      "key_topics": [
+        "Google Cloud",
+        "Spanner",
+        "AI Architecture",
+        "Supply Chain",
+        "Agent Development Kit",
+        "Model Context Protocol",
+        "Data Centers"
+      ],
+      "url": "/tech/2026/12/26/architecting-google-data-center-supply-chain-ai-platform.html"
     }
   ],
-  "last_updated": "2026-12-25T18:32:19.629620+00:00"
+  "last_updated": "2026-12-26T01:00:15.698031+00:00"
 }
