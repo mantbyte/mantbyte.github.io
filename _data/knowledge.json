@@ -8481,7 +8481,23 @@
         "Threat Intelligence"
       ],
       "url": "/tech/2026/12/27/north-korean-hackers-genai-crypto-theft.html"
+    },
+    {
+      "title": "Breaking the Boundary: Deconstructing the Proxmox VE Container Escape Flaw (CVE-2026-157312)",
+      "slug": "proxmox-ve-container-escape-cve-2026-157312",
+      "date": "2026-12-27",
+      "category": "Tech",
+      "key_topics": [
+        "Proxmox",
+        "CVE-2026-157312",
+        "Container Escape",
+        "Cybersecurity",
+        "Integer Overflow",
+        "Linux",
+        "Virtualization"
+      ],
+      "url": "/tech/2026/12/27/proxmox-ve-container-escape-cve-2026-157312.html"
     }
   ],
-  "last_updated": "2026-12-26T21:34:17.244703+00:00"
+  "last_updated": "2026-12-27T05:01:13.644555+00:00"
 }
