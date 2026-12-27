@@ -8513,7 +8513,22 @@
         "Manufacturing"
       ],
       "url": "/geopolitics/2026/12/27/china-ev-dominance-threatens-western-automakers.html"
+    },
+    {
+      "title": "Cracking the Margin: New Collision Attacks on Reduced-Step SHA-512 Explained",
+      "slug": "sha-512-collision-attacks-reduced-step-vulnerabilities",
+      "date": "2026-12-28",
+      "category": "Tech",
+      "key_topics": [
+        "SHA-512",
+        "Cryptography",
+        "Cybersecurity",
+        "Hash Functions",
+        "Cryptanalysis",
+        "Security Architecture"
+      ],
+      "url": "/tech/2026/12/28/sha-512-collision-attacks-reduced-step-vulnerabilities.html"
     }
   ],
-  "last_updated": "2026-12-27T12:55:29.633480+00:00"
+  "last_updated": "2026-12-27T19:31:15.440600+00:00"
 }
