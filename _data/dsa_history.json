@@ -114,5 +114,6 @@
   "Sliding Window - Monotonic Deque - Range Maximum Queries",
   "Bit Manipulation & Greedy - Array Equalization via Bitwise Operations",
   "Array - Greedy & Fenwick Tree - Inversion Count and Swaps Optimization",
-  "Tree - Binary Lifting & Segment Tree - GCD Path Queries"
+  "Tree - Binary Lifting & Segment Tree - GCD Path Queries",
+  "Tree - Heavy-Light Decomposition & Segment Tree - GCD Path Queries"
 ]
