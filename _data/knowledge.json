@@ -8528,7 +8528,23 @@
         "Security Architecture"
       ],
       "url": "/tech/2026/12/28/sha-512-collision-attacks-reduced-step-vulnerabilities.html"
+    },
+    {
+      "title": "JSON Huang: Parsing JSON at GPU Scale to Overtake SIMD",
+      "slug": "json-huang-gpu-parsing-overtakes-simd",
+      "date": "2026-12-28",
+      "category": "Tech",
+      "key_topics": [
+        "GPU",
+        "JSON",
+        "SIMD",
+        "Data Pipelines",
+        "Performance",
+        "C++",
+        "Hardware Acceleration"
+      ],
+      "url": "/tech/2026/12/28/json-huang-gpu-parsing-overtakes-simd.html"
     }
   ],
-  "last_updated": "2026-12-27T19:31:15.440600+00:00"
+  "last_updated": "2026-12-28T00:47:43.264752+00:00"
 }
