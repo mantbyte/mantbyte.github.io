@@ -115,5 +115,6 @@
   "Bit Manipulation & Greedy - Array Equalization via Bitwise Operations",
   "Array - Greedy & Fenwick Tree - Inversion Count and Swaps Optimization",
   "Tree - Binary Lifting & Segment Tree - GCD Path Queries",
-  "Tree - Heavy-Light Decomposition & Segment Tree - GCD Path Queries"
+  "Tree - Heavy-Light Decomposition & Segment Tree - GCD Path Queries",
+  "Bit Manipulation & Trie - Maximum XOR Subarray"
 ]
