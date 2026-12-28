@@ -8544,7 +8544,23 @@
         "Hardware Acceleration"
       ],
       "url": "/tech/2026/12/28/json-huang-gpu-parsing-overtakes-simd.html"
+    },
+    {
+      "title": "Silicon Chokepoints: Semiconductor Export Controls, Taiwan, and the Geopolitical AI Race",
+      "slug": "silicon-chokepoints-semiconductor-export-controls",
+      "date": "2026-12-28",
+      "category": "Geopolitics",
+      "key_topics": [
+        "semiconductors",
+        "export-controls",
+        "taiwan",
+        "artificial-intelligence",
+        "geopolitics",
+        "tsmc",
+        "hardware"
+      ],
+      "url": "/geopolitics/2026/12/28/silicon-chokepoints-semiconductor-export-controls.html"
     }
   ],
-  "last_updated": "2026-12-28T00:47:43.264752+00:00"
+  "last_updated": "2026-12-28T11:01:31.010131+00:00"
 }
