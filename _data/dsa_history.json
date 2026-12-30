@@ -117,5 +117,6 @@
   "Tree - Binary Lifting & Segment Tree - GCD Path Queries",
   "Tree - Heavy-Light Decomposition & Segment Tree - GCD Path Queries",
   "Bit Manipulation & Trie - Maximum XOR Subarray",
-  "Array - Bitwise Operations & Greedy - Prefix Bit Reduction"
+  "Array - Bitwise Operations & Greedy - Prefix Bit Reduction",
+  "Bit Manipulation & Greedy - Array Equalization via Bitwise Operations"
 ]
