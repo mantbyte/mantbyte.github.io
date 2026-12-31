@@ -8655,7 +8655,23 @@
         "Uber"
       ],
       "url": "/tech/2026/12/31/uber-cloud-migration-750-petabytes-gcp.html"
+    },
+    {
+      "title": "Google Rolls Out Post-Quantum TLS Protection for Android: What Developers Need to Know",
+      "slug": "google-post-quantum-tls-android",
+      "date": "2026-12-31",
+      "category": "Tech",
+      "key_topics": [
+        "Android",
+        "Post-Quantum",
+        "TLS",
+        "Cybersecurity",
+        "Encryption",
+        "Google",
+        "Mobile Security"
+      ],
+      "url": "/tech/2026/12/31/google-post-quantum-tls-android.html"
     }
   ],
-  "last_updated": "2026-12-31T05:43:03.221264+00:00"
+  "last_updated": "2026-12-31T14:08:24.414181+00:00"
 }
