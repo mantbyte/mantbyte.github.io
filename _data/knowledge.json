@@ -8702,7 +8702,23 @@
         "Automation"
       ],
       "url": "/tech/2027/01/01/rebuilding-paypal-chargehound-multi-agent-workflow.html"
+    },
+    {
+      "title": "Silent Code Leaks: Analyzing the Codex Desktop Telemetry and Git Diff Bug",
+      "slug": "silent-code-leaks-codex-desktop-bug",
+      "date": "2027-01-01",
+      "category": "Tech",
+      "key_topics": [
+        "Codex",
+        "Telemetry",
+        "Git Diff",
+        "Security Vulnerability",
+        "AI Assistants",
+        "Data Privacy",
+        "Developer Tools"
+      ],
+      "url": "/tech/2027/01/01/silent-code-leaks-codex-desktop-bug.html"
     }
   ],
-  "last_updated": "2027-01-01T06:01:17.552202+00:00"
+  "last_updated": "2027-01-01T14:52:12.002575+00:00"
 }
