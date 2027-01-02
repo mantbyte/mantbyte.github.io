@@ -8718,7 +8718,23 @@
         "Developer Tools"
       ],
       "url": "/tech/2027/01/01/silent-code-leaks-codex-desktop-bug.html"
+    },
+    {
+      "title": "Running Wi-Fi Drivers in Userspace via Exsul and Linux Kernel Abstraction",
+      "slug": "exsul-wifi-drivers-userspace-linux",
+      "date": "2027-01-02",
+      "category": "Tech",
+      "key_topics": [
+        "Linux Kernel",
+        "Exsul",
+        "Wi-Fi Drivers",
+        "Userspace",
+        "Cybersecurity",
+        "ELF",
+        "Operating Systems"
+      ],
+      "url": "/tech/2027/01/02/exsul-wifi-drivers-userspace-linux.html"
     }
   ],
-  "last_updated": "2027-01-01T14:52:12.002575+00:00"
+  "last_updated": "2027-01-02T05:31:55.025935+00:00"
 }
